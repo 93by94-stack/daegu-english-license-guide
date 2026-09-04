@@ -71,6 +71,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 .section-kicker.blue { color: var(--blue); }
+.section-kicker.orange { color: #a85c00; }
 
 .hero h1 {
   margin: 0;
@@ -96,6 +97,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .countries-card { border-top: 5px solid var(--green); }
 .renewal-card { border-top: 5px solid var(--blue); }
+.caution-card { border-top: 5px solid #d98200; }
 
 .section-heading {
   display: flex;
@@ -246,6 +248,43 @@ button, a { -webkit-tap-highlight-color: transparent; }
   font-weight: 800;
   border-radius: 14px;
   padding: 14px 16px;
+}
+
+.caution-list {
+  margin-top: 12px;
+}
+
+.caution-item {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 11px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.caution-item:last-child { border-bottom: 0; }
+
+.caution-item .check {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fff4e5;
+  color: #a85c00;
+  font-weight: 900;
+  font-size: .88rem;
+}
+
+.caution-item p {
+  margin: 2px 0 0;
+  color: #39444e;
+  font-size: .93rem;
+}
+
+.caution-item strong {
+  color: #8b4b00;
 }
 
 .info-list {

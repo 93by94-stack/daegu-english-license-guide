@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a8f3c" />
+  <meta name="description" content="대구운전면허시험장 영문 운전면허증 이용 안내" />
+  <title>영문 운전면허증 이용 안내 | 대구운전면허시험장</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <img class="header-logo" src="./assets/koroad-daegu-logo.png" alt="한국도로교통공단 대구운전면허시험장" />
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <p class="eyebrow">영문 운전면허증 이용 안내</p>
+      <h1>출국 전, 인정국가와 갱신 안내를 확인하세요.</h1>
+      <p class="hero-copy">종이 안내문 대신 QR로 확인할 수 있도록 모바일 화면에 맞춰 구성했습니다.</p>
+    </section>
+
+    <section class="card countries-card" aria-labelledby="countries-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">COUNTRIES</p>
+          <h2 id="countries-title">영문 운전면허증 인정국가</h2>
+        </div>
+        <div class="updated-badge" id="updatedBadge">기준일 확인 중</div>
+      </div>
+
+      <p class="section-intro">
+        대한민국 영문 운전면허증으로 별도 국제운전면허증 없이 운전이 가능한 국가(지역)입니다.
+      </p>
+
+      <div id="countrySummary" class="summary-box"></div>
+      <div id="countryAccordion" class="accordion"></div>
+
+      <div class="notice warning">
+        <strong>출국 전 반드시 확인해 주세요.</strong>
+        <p>
+          인정국가는 국가별 법령·정책 등에 따라 변경될 수 있습니다. 실제 사용 가능 여부,
+          운전 허용기간, 지참서류 등은 출국 전 또는 입국 전에 현지 대한민국 대사관 등을 통해 확인해 주세요.
+        </p>
+      </div>
+
+      <a class="official-link" href="https://www.safedriving.or.kr/diGuide/selectDiGuide20.do" target="_blank" rel="noopener noreferrer">
+        안전운전 통합민원에서 최신 인정국가 확인하기
+        <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section class="card renewal-card" aria-labelledby="renewal-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker blue">RENEWAL</p>
+          <h2 id="renewal-title">적성검사 · 면허 갱신 안내</h2>
+        </div>
+      </div>
+
+      <div class="info-list">
+        <article class="info-item">
+          <div class="num">01</div>
+          <div>
+            <h3>1종 운전면허 및 70세 이상 2종 운전면허</h3>
+            <p>
+              면허증 앞면의 정기적성검사기간 내에 적성검사를 받지 않으면
+              <strong>과태료 3만원</strong>이 부과되며, 정기적성검사를 받지 않고 1년이 경과하면 운전면허가 취소됩니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="info-item">
+          <div class="num">02</div>
+          <div>
+            <h3>2종 운전면허 소지자(정기적성검사 대상자 제외)</h3>
+            <p>
+              면허증 앞면의 갱신기간 내에 운전면허증을 갱신하지 않으면
+              <strong>과태료 2만원</strong>이 부과됩니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="info-item">
+          <div class="num">03</div>
+          <div>
+            <h3>신청 장소</h3>
+            <p>정기적성검사와 면허증 갱신 신청은 가까운 경찰서 또는 운전면허시험장에서 할 수 있습니다.</p>
+          </div>
+        </article>
+
+        <article class="info-item">
+          <div class="num">04</div>
+          <div>
+            <h3>알림서비스</h3>
+            <p>
+              안전운전 통합민원에서 알림서비스를 신청하면 적성검사(갱신) 기간 안내를 문자·이메일로 받을 수 있습니다.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="contact-box">
+        <span>한국도로교통공단</span>
+        <a href="https://www.koroad.or.kr" target="_blank" rel="noopener noreferrer">www.koroad.or.kr</a>
+        <a href="tel:15771120">☎ 1577-1120</a>
+      </div>
+    </section>
+
+    <section class="card share-card" aria-labelledby="share-title">
+      <div>
+        <p class="section-kicker">SHARE</p>
+        <h2 id="share-title">공유하기</h2>
+        <p>가족이나 동행자에게 이 안내 페이지를 바로 공유할 수 있습니다.</p>
+      </div>
+      <div class="share-actions">
+        <button id="shareBtn" class="share-btn primary" type="button">공유하기</button>
+        <button id="copyBtn" class="share-btn" type="button">링크 복사</button>
+      </div>
+      <p id="shareStatus" class="share-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="eco-note">종이 안내문 대신 QR 이용으로 종이 사용 절감에 동참해 주세요.</p>
+      <img class="footer-logo" src="./assets/koroad-ci.png" alt="한국도로교통공단 KOROAD" />
+      <p class="footer-meta">대구운전면허시험장 · 영문 운전면허증 이용 안내</p>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

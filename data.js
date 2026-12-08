@@ -12,7 +12,7 @@
 */
 
 window.LICENSE_GUIDE_DATA = {
-  updatedAt: "2026. 11. 18. 기준",
+  updatedAt: "2026. 11. 18.",
   totalCountries: 68,
   totalRegions: 122,
   regions: [

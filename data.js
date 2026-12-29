@@ -8,13 +8,15 @@
   2) totalCountries / totalRegions 변경
   3) 지역별 countriesCount / regionsCount 변경
   4) 해당 지역의 countries 문구 수정
+
+  최신 기준: 2026. 12. 23.
   ============================================================
 */
 
 window.LICENSE_GUIDE_DATA = {
-  updatedAt: "2026. 11. 18.",
-  totalCountries: 68,
-  totalRegions: 122,
+  updatedAt: "2026. 12. 23.",
+  totalCountries: 69,
+  totalRegions: 123,
   regions: [
     {
       name: "아시아",
@@ -42,9 +44,9 @@ window.LICENSE_GUIDE_DATA = {
     },
     {
       name: "아프리카",
-      countriesCount: 11,
-      regionsCount: 11,
-      countries: "나이지리아, 모리셔스, 모잠비크, 세이셸, 시에라리온, 알제리, 중앙아프리카공화국, 차드, 카메룬, 르완다, 라이베리아"
+      countriesCount: 12,
+      regionsCount: 12,
+      countries: "나이지리아, 모리셔스, 모잠비크, 세이셸, 시에라리온, 알제리, 중앙아프리카공화국, 차드, 카메룬, 르완다, 라이베리아, 우간다"
     }
   ],
   specialNotes: [
